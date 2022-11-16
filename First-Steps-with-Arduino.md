@@ -21,3 +21,17 @@ After installing Arduino IDE you will see the next window.
 - In **Tools>Boards**, scroll down in the boards' list you can see the Arduino boards with Nano Mbed and NanoConnect RP2040.
 
 ![duinobomber](https://docs.arduino.cc/static/fbc1aa7f283646cdad3f0942fc32615b/4ef49/install_mbed_img04.png)
+
+## Selecting the port
+Now, let's make sure that our board is found by our computer, by selecting the port. Regardless what kind of program we are uploading to the board, we always need to choose the port for the board we are using. This is simply done by navigating to Tools > Port, where you select your board from the list.
+
+![selectport](https://docs.arduino.cc/static/c6a13762a03a146cad975d48285fd084/4ef49/install_mbed_img05.png) 
+
+This will look different depending on what kind of operative system you are using.
+
+- For Windows users, it could look like this:
+
+`<COM14> (Arduino Nano BLE)`
+- For MAC users, it could look like this:
+
+`/dev/cu.usbmodem14112 (Arduino Nano BLE)`
