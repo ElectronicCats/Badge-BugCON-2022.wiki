@@ -35,3 +35,6 @@ This will look different depending on what kind of operative system you are usin
 - For MAC users, it could look like this:
 
 `/dev/cu.usbmodem14112 (Arduino Nano BLE)`
+
+## Uploading a example
+You are now ready to start using your board! The easiest way to check that everything is working, is to upload just a example to your board. This is done by navigating to File > [Examples](https://github.com/ElectronicCats/Badge-BugCON-2022/tree/main/Hardware).
