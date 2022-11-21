@@ -1,1 +1,2 @@
 Welcome to the Badge-BugCON-2022 wiki!
+![BadgeBugCON](https://camo.githubusercontent.com/6f3aa23c7525d4b1def1577693b5d87ffd7ce94f200faa135d8bb6a308d90618/68747470733a2f2f7777772e627567636f6e2e6f72672f696d672f6c6f676f5f627567636f6e5f323032322e6a7067)
